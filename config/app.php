@@ -99,6 +99,9 @@ return [
 
     'key' => env('APP_KEY'),
 
+    'api_access_key' => env('API_ACCESS_KEY'),
+    'pwd_key' => env('PWD_KEY'),
+
     'previous_keys' => [
         ...array_filter(
             explode(',', (string) env('APP_PREVIOUS_KEYS', ''))

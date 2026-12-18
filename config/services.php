@@ -14,6 +14,11 @@ return [
     |
     */
 
+    'jwt' => [
+        'secret' => env('JWT_SECRET'),
+        'ttl' => (int) env('JWT_TTL', 3600), // seconds
+    ],
+
     'postmark' => [
         'key' => env('POSTMARK_API_KEY'),
     ],
